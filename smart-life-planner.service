@@ -1,0 +1,39 @@
+[Unit]
+Description=Smart Life Planner Web Application
+After=network.target
+
+[Service]
+Type=exec
+User=smartplanner
+Group=smartplanner
+WorkingDirectory=/opt/smart-life-planner
+Environment=SMART_PLANNER_SECRET=your-64-char-hex-secret-here
+Environment=SMART_PLANNER_HTTPS=1
+Environment=SMART_PLANNER_INSTANCE=/var/lib/smart-life-planner/instance
+ExecStart=/opt/smart-life-planner/.venv/bin/gunicorn \
+    --workers 4 \
+    --worker-class sync \
+    --bind 0.0.0.0:8080 \
+    --timeout 120 \
+    --keep-alive 5 \
+    --max-requests 1000 \
+    --max-requests-jitter 100 \
+    --access-logfile /var/log/smart-life-planner/access.log \
+    --error-logfile /var/log/smart-life-planner/error.log \
+    --log-level info \
+    "web.app:create_app()"
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+# Security hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/smart-life-planner /var/log/smart-life-planner
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

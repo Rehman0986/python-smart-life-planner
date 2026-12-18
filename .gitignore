@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Editors
+.idea/
+.vscode/
+
+# Generated reports: keep the folder, not the PDFs (sample PDFs live in docs/sample_reports/)
+reports/*
+!reports/.gitkeep
+
+# Safety files created by the app
+*.corrupt
+*.tmp
+
+# Private data: use `python main.py --data-dir my_private_data` to keep real records out of the repository
+my_private_data/
+private_data/
+
+# Instance folder with secrets, user data, password hashes, PDFs
+instance/
+
+# Environment variables (never commit real secrets)
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+var/log/
+
+# OS
+.DS_Store
+Thumbs.db

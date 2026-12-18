@@ -1,0 +1,9 @@
+# Required by the application
+reportlab>=4.0        # PDF report generation
+flask>=3.0            # web app (python run_web.py)
+gunicorn>=23.0        # production WSGI server (Linux)
+waitress>=3.0         # production WSGI server (Windows)
+
+# Required to run the automated tests
+pytest>=7.4
+pypdf>=4.0            # reads the generated PDFs back so the tests can check their text
