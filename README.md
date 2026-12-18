@@ -1557,7 +1557,11 @@ Available amount: PKR 100,000.00
 
 ## 18. Sample PDF Reports
 
-The sample PDFs are in [`docs/sample_reports/`](docs/sample_reports/). They were made with the shipped developer configuration, so the footer shows the template e-mail until you replace it (section 4).
+The sample PDFs are in [`docs/sample_reports/`](docs/sample_reports/). They have been generated with the current developer configuration from `config/developer.json`:
+
+**Developer:** Abdul Rehman  
+**GitHub:** [@Rehman0986](https://github.com/Rehman0986)  
+**Email:** rehmanraj948@gmail.com
 
 ### 18.1 Trip Report Content
 
