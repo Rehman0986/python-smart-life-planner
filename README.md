@@ -1578,9 +1578,6 @@ The sample PDFs are in [`docs/sample_reports/`](docs/sample_reports/). They have
 | Page 1 | Heading, Monthly Financial Report title, Report Date, Budget Month, Unique Report ID, Budget Type, Total Available Amount, Category-wise Planned/Actual/Difference, Total Planned, Total Actual, Remaining Balance, Savings, Savings Percentage, Overspending Categories, Unallocated Amount |
 | Page 2 | List of Recorded Expenses (continues on extra pages if needed), Developer Footer (Name, GitHub, Email), Report ID, Page X of Y |
 
-![Budget PDF page 1](images/pdf_budget_page-1.png)
-![Budget PDF page 2](images/pdf_budget_page-2.png)
-
 ### 18.3 PDF Generation Rules
 
 | Rule | Description |
