@@ -1565,19 +1565,13 @@ The sample PDFs are in [`docs/sample_reports/`](docs/sample_reports/). They have
 
 ### 18.1 Trip Report Content
 
-**Trip report** ([sample_trip_report.pdf](docs/sample_reports/sample_trip_report.pdf))
-
 | Page | Content |
 |---|---|
 | Page 1 | Heading, Trip Plan title, Generation date, Unique Report ID, Destination, Departure City, Travellers, Days, Nights, Transport & Accommodation Preferences, Cost Breakdown (Transportation, Accommodation, Food, Activities, Miscellaneous, Emergency Allowance), Total Estimated Cost, Cost Per Person, Available Budget, Remaining Balance/Shortage, Feasibility Status |
 | Page 2 | Day-wise Itinerary, Note about cost estimates, Developer Footer (Name, GitHub, Email), Report ID, Page X of Y |
 
-![Trip PDF page 1](images/pdf_trip_page-1.png)
-![Trip PDF page 2](images/pdf_trip_page-2.png)
 
 ### 18.2 Monthly Budget Report Content
-
-**Monthly budget report** ([sample_budget_report.pdf](docs/sample_reports/sample_budget_report.pdf))
 
 | Page | Content |
 |---|---|
